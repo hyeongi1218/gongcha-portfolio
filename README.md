@@ -79,5 +79,3 @@ flowchart LR
 | [infra/catalog](infra/catalog) | 회차별 재고 원본을 Athena에서 조회하는 테이블 정의 |
 | [sql/mart](sql/mart) | 기상·시간대별 수요와 대여소 간 거리 계산에 사용한 팀 SQL |
 | [docs/operations.md](docs/operations.md) | 결측 처리, 장애 감지, 판정 검증과 Silver 협업 기록 |
-
-Python과 SQL 파일은 [팀 공개 버전 `cba7f49`](https://github.com/MainHHH/sesac-gongcha/tree/cba7f49ede24d1ace97a53700c533fcdfce08475)에서 발췌했습니다. 실행에는 팀의 AWS 리소스와 원천 API 설정이 필요합니다. 화면 캡처와 AWS 구성도, 시연 영상은 [이재민 팀장의 공개 포트폴리오](https://github.com/MainHHH/gongcha-portfolio/tree/95cf6f0a2cdddec16a77a59c4d38b321e9adb081/docs/portfolio)에서 가져와 [이 저장소의 자료 폴더](docs/portfolio)에 원본 그대로 담았습니다.
